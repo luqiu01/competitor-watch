@@ -1,0 +1,37 @@
+name: Weekly competitor digest
+
+on:
+  schedule:
+    - cron: "17 13 * * 1" # Mondays 13:17 UTC
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: competitor-watch
+  cancel-in-progress: false
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Fetch pages and write digest
+        run: node bin/watch.mjs
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          ANTHROPIC_MODEL: ${{ vars.ANTHROPIC_MODEL }}
+          SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
+      - name: Commit snapshots and digest
+        run: |
+          git config user.name "competitor-watch[bot]"
+          git config user.email "competitor-watch@users.noreply.github.com"
+          git add snapshots digests
+          if git diff --cached --quiet; then echo "Nothing new."; exit 0; fi
+          git commit -m "Digest $(date -u +%F)"
+          git push

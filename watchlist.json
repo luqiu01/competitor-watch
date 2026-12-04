@@ -1,0 +1,31 @@
+{
+  "about": {
+    "product": "Prospect Brief",
+    "whatWeSell": "AI account research for B2B sales teams. Every claim is tied to a quoted source, ICP scores are explained criterion by criterion, and nothing syncs to the CRM without approval.",
+    "icp": "B2B sales and RevOps teams of 5 to 50 reps that run outbound"
+  },
+  "competitors": [
+    {
+      "name": "Clay",
+      "pages": [
+        { "label": "Home", "kind": "positioning", "url": "https://www.clay.com/" },
+        { "label": "Pricing", "kind": "pricing", "url": "https://www.clay.com/pricing" },
+        { "label": "Changelog", "kind": "changelog", "url": "https://www.clay.com/changelog" }
+      ]
+    },
+    {
+      "name": "Apollo.io",
+      "pages": [
+        { "label": "Home", "kind": "positioning", "url": "https://www.apollo.io/" },
+        { "label": "Pricing", "kind": "pricing", "url": "https://www.apollo.io/pricing" }
+      ]
+    },
+    {
+      "name": "Common Room",
+      "pages": [
+        { "label": "Home", "kind": "positioning", "url": "https://www.commonroom.io/" },
+        { "label": "Pricing", "kind": "pricing", "url": "https://www.commonroom.io/pricing/" }
+      ]
+    }
+  ]
+}

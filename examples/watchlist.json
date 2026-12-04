@@ -1,0 +1,23 @@
+{
+  "about": {
+    "product": "Prospect Brief",
+    "whatWeSell": "AI account research for B2B sales teams. Every claim is tied to a quoted source.",
+    "icp": "B2B sales teams of 5 to 50 reps that run outbound"
+  },
+  "competitors": [
+    {
+      "name": "Acme Prospecting",
+      "pages": [
+        { "label": "Pricing", "kind": "pricing", "url": "https://acme.example/pricing" },
+        { "label": "Changelog", "kind": "changelog", "url": "https://acme.example/changelog" }
+      ]
+    },
+    {
+      "name": "Brightlead",
+      "pages": [
+        { "label": "Home", "kind": "positioning", "url": "https://brightlead.example/" },
+        { "label": "Careers", "kind": "hiring", "url": "https://brightlead.example/careers" }
+      ]
+    }
+  ]
+}
