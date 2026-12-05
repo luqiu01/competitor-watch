@@ -1,0 +1,189 @@
+GTM engineering
+54% of the fastest-growing private B2B SaaS companies have a GTM engineer.
+Experience the movement
+Build systems to grow revenue
+Infrastructure to get any data, run agentic workflows, and launch GTM plays.
+Start free trial
+Get a demo
+or install directly with
+Paste in your coding agent
+Copy
+Set up the Clay plugin by following the steps in https://github.com/clay-run/agent-plugins
+Trusted by more than 500,000 leading GTM teams of all sizes. Inspired by our customers . Built with love .
+Stevie Case
+Chief Revenue Officer
+“Clay has one of the most practical and exciting applications of AI, in a decades-old practice that has long been stale."
+view open ai
+Keith Jones
+GTM Systems Lead
+Stevie Case
+Chief Revenue Officer
+“Clay has become the orchestration layer for everything GTM. Salesforce for record-keeping, Snowflake for product data, and Clay for turning it all into automated action.”
+text
+Kyle Ketchum
+Ops
+Stevie Case
+Chief Revenue Officer
++140%
+outbound
+pipeline
+text
+Stevie Case
+Chief Revenue Officer
+Stevie Case
+Chief Revenue Officer
+Stevie Case
+Chief Revenue Officer
+80%+
+enrichment
+coverage
+text
+Stevie Case
+Chief Revenue Officer
+text
+Stevie Case
+Chief Revenue Officer
+Stevie Case
+Chief Revenue Officer
+All inbound
+qualified and scored with Clay
+“Clay 3x'd our enrichment rate and unlocked AI-powered GTM workflows that were infeasible before”
+text
+Adam Wall
+Head of Sales Operations
+Stevie Case
+Chief Revenue Officer
+“In our first AI Hackathon week, we unlocked data across YouTube, Ads, Cloud, and CapitalG into powerful AI workflows.”
+text
+2x
+demos from
+cold email
+text
+Stevie Case
+Chief Revenue Officer
+Stevie Case
+Chief Revenue Officer
+3x
+reply
+rate
+text
+Stevie Case
+Chief Revenue Officer
+Stevie Case
+Chief Revenue Officer
+Stevie Case
+Chief Revenue Officer
++50%
+SQLs
+text
+Stevie Case
+Chief Revenue Officer
+Stevie Case
+Chief Revenue Officer
+“I love using and working with Clay because its extensive customization options allow it to seamlessly integrate into various systems, making it an essential part of our tech stack.”
+David Bulmer
+Sales Ops
+Stevie Case
+Chief Revenue Officer
+Name
+GTM engineers build on Clay
+Reach every buyer by finding all the datapoints possible.
+TAM Sourcing
+Automated Inbound
+Lead Scoring
+Automated Outbound
+CRM Enrichment
+Launch Ads
+Rep Productivity
+Tab: TAM Sourcing
+Find every account in your TAM in one place.
+Tab: Automated Inbound
+Enrich, score, and route every lead to the right rep in minutes.
+Tab: Lead Scoring
+Prioritize the highest-converting leads using real-time intent and engagement signals.
+Tab: Automated Outbound
+Personalize outreach with live intent signals to reach the right buyers at the right time.
+Tab: CRM Enrichment
+Keep CRM records accurate, complete, and continuously refreshed with live data.
+Tab: Launch Ads
+Turn top accounts from your CRM into precision ad campaigns on LinkedIn, Meta and Google Ads.
+Tab: Rep Productivity
+Automate research, prep, and follow-ups to let reps spend time closing deals.
+What do you want to build?
+Submit
+Find phone numbers for controllers or accounting directors in the US or UK with 100-1,000 employees
+Find companies with 30+ sales reps, $10M+ in revenue, and a free trial button on their website
+Find companies with 3+ open roles that mention international expansion in the job descriptions
+Find people data
+Find company data
+Find jobs data
+Submit
+Build, test, and scale any GTM play you can imagine.
+Orchestration
+Data
+Get data from the most complete data marketplace
+One contract to buy data from 200+ data and AI vendors in Clay’s marketplace. Create intent signals from anything on the internet. Bring 1st and 3rd party data together.
+Anthropic 3x’d their enrichment rate with Clay’s data marketplace.
+Intercom grew outbound pipeline 140% by continuously researching target accounts for headcount change, technographics, and web intent.
+Mistral AI cut the time to map their TAM and score accounts from 2 months to 10 days.
+Start free trial
+Explore data marketplace
+agents
+Put agents that know your business to work
+Run GTM plays with agents that understand your business and accounts. Turn context into research, scoring, and personalized outreach, with shared learning that makes each play smarter.
+OpenAI used Clay to fully automate pre-call prep by researching prospect bios, earning reports, and company changes in the last 90 days.
+Canva saved 4 hrs/rep/week by automating contact sourcing to feed their agentic AI outbound motion.
+Vanta cut post-call follow-up time from 3 days to <1 with agents tailoring messaging based on SOC 2 badges, compliance signals, and security job posts.
+Start free trial
+Explore agents
+orchestration
+Build GTM plays on a visual canvas
+Use clicks, code, or chat with Clay to build GTM plays you can easily see. Troubleshoot faster, collaborate across teams, and reuse logic across all of your runs.
+ElevenLabs ’ increased SQLs by +50% by reducing speed-to-lead to <5 mins.
+Verkada 2x’d warm lead replies by automatically analyzing email replies to route to the right nurture campaign.
+Lovable booked 50% more qualified meetings per rep by routing prospects to best-fit rep based on firmographics and current company priorities.
+Start free trial
+Explore visual workflows
+ACTIVATION
+Launch new plays as fast as you have ideas
+Trigger emails, ads, and more with integrations to your existing GTM tools. Write 1:1 messaging for every prospect programmatically. Launch new tests in days.
+Rippling 2x’d cold email performance by automatically tailoring email copy based on persona and enriched account data.
+Legora increased qualified lead volume +60% using research agents to trigger personalized campaigns to ICPs based on their public interests.
+Figma increased PLG conversion by automatically prospecting into self-serve accounts with both usage spikes and recent hiring signals.
+Start free trial
+Learn more about building plays
+GTM INFRASTRUCTURE
+Build systems that make reps more productive
+Start free trial
+Reps can self-serve the best prospecting data. Chat to get full account context in natural language. Build centralized workflows for any rep to run.
+Pendo reps hit 200% of quota using agents for account research, tailored messaging and pre-call prep.
+Hex sales reps got a +50% lift in their close-rate by contacting qualified leads the same-day they show intent.
+Terrapinn generates +19% more revenue per rep and reduced acquisition cost by 90% using Claygent to find and qualify leads.
+Hear from the teams that grow with Clay
+How Hex increased inbound win-rate 50% using Clay
+Read case study
+How Hex increased inbound win-rate 50% using Clay
+00:00
+/
+00:00
+Start free trial
+How Verkada GTM team expanded in 28 European countries using Clay
+Read case study
+Learn more about GTM engineering
+Blog
+Use Clay and Claude to build your GTM growth engine
+Read article
+Get started with Clay
+Find the content that helps you level up your GTM skills and build confidently with Clay.
+Go to University
+Livestream
+How Clay Uses Clay: ABM campaigns to break into Tier 1 accounts
+Watch
+Blog
+GTM Engineering: What It Is, How It Works, and How to Hire
+Read story
+Come and join us
+See open roles
+Blog
+How to hire a go-to-market engineer for the agentic GTM era
+Read story
