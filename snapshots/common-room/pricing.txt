@@ -1,0 +1,172 @@
+Product
+Common Room
+Buyer Intelligence
+Person360™
+Enrichment
+Prospector
+AI Scoring
+Ads
+Buying Committee
+RoomieAI™
+MCP & CLI
+Integrations
+Zoom
+Revenue Accelerator
+Auto Dialer
+Engage
+AI Coaching
+Forecast
+Common Room & Zoom
+Buyer intelligence and revenue execution. In on lifecycle, end-to-end.
+How they work together →
+Solutions
+Account-based Marketing (ABM)
+Demand Gen
+RevOps
+Sales (AEs)
+Sales Development (SDRs)
+Resources
+Resource Hub
+Blog
+Docs
+Academy
+Events & Webinars
+Playbooks
+Signal Guides
+AI Prompts
+Community
+Podcast
+Featured
+Customer Story
+How Squarespace served 120,000 designers with a team of ten
+Nov 17th, 2026
+Blog post
+Same Chat. Sharper Instincts.
+Nov 17th, 2026
+Customers
+Pricing
+Request demo
+Pricing
+Know your buyer. Pick your plan.
+Complete buyer intelligence at every tier.
+The difference is scale, not accuracy.
+Common Room Zoom
+Essential
+$2,500/mo
+Billed annually
+5 seats included
+Up to 100k contacts
+5k RoomieAI research credits
+2.5k Prospector credits
+Unlimited alerts, workflows and segments
+Select integrations
+Shared CSM
+Request demo
+Advanced
+Custom
+15 seats included
+Up to 250k contacts
+7.5k RoomieAI research credits
+7.5k Prospector credits
+Unlimited alerts, workflows
+and segments
+Select integrations
+Dedicated CSM
+Request demo
+Enterprise
+Custom
+30 seats included
+Up to 750k contacts
+10K RoomieAI research credits
+15K Prospector credits
+Unlimited alerts, workflows
+and segments
+Comprehensive integrations
+Dedicated CSM
+Request demo
+Find your plan
+Features
+Essential
+Advanced
+Enterprise
+RoomieAI™ Activate
+RoomieAI™ Capture
+RoomieAI™ Research
+RoomieAI™ Messages
+Person360™
+Buying Committee
+AI Scoring
+Ask CR Anything
+Spark Notifications
+Spark Briefs
+Bombora Company Surge® Topics
+6 topics
+12 topics
+25 topics
+Custom Signals
+Job Changes Tracking
+Aggregated Signals
+Social & Community Engagement
+DataAgent DataAgent Actions available as an add-on.
+View Only
+Prospector Additional Prospector credits are available as an add-on.
+Product Signals
+Add-On Only
+Common Room MCP
+CLI
+Custom Product Entities
+Premium Phone Number Enrichment
+100 Credits
+200 Credits
+Website Activity
+240k/yr
+480k/yr
+960k/yr
+Website Deanonymization
+1k/mo
+Unlimited
+Automated Workflow Templates
+Automated Custom Workflows
+Chrome Extension
+Slack & Email Alerts
+Custom Reports
+In-Product Data Exports
+Add-On Only
+Auto-Recurring Data Exports
+Add-On Only
+CRM Integration
+SEP Integration
+Slack Integration
+Other Integrations
+Custom
+Webhooks
+Privacy, Reliability & Compliance
+SSO (GSuite, GitHub)
+SAML/SCIM Security
+Email Support
+Implementation
+Starter Package
+Core Package
+Premier Package
+Customer Success Manager
+Shared
+Dedicated
+Common questions
+Which plan is right for my team?
+Essential is for teams getting started with signal-based selling: you get core enrichment, RoomieAI™ research, Prospector, Spark, and key integrations out of the box. Advanced is for teams ready to scale outbound with more contacts, more Prospector credits, and deeper RoomieAI™ capacity. Enterprise is for complex GTM organizations that need product signal integration, auto-recurring data exports, expanded seats, and dedicated support to govern execution across large teams. Still not sure? Request a demo and we'll map your motion to the right plan.
+Which integrations are available?
+Every plan connects to your CRM, sales engagement platform (SEP), and Slack out of the box. Common Room also includes its MCP server across all plans, so your AI assistants and agents can reach buyer intelligence wherever work gets done. You can see the full integration library here .
+Can I add on features as my team grows?
+Yes. Common Room is built to scale with your GTM motion. You can add DataAgent for full data quality and deduplication management, expand Prospector credits, add product signal integration, or move up to a higher tier as your team and motion evolve. Your account team can walk you through what makes sense at each stage.
+How does Prospector pricing compare to ZoomInfo?
+Prospector delivers a significantly more cost-effective alternative to ZoomInfo — often at around 20% of the cost — while going beyond standalone contact data. Instead of paying for static records and repeated re-enrichment, Common Room continuously updates buyer and account intelligence and embeds it directly into sales workflows, helping teams identify, prioritize, and act on the right buyers faster.
+Are you SOC2 certified?
+Yes. Common Room is SOC 2 certified. You can learn more about our security practices and access security documentation ..
+Are you GDPR compliant?
+Yes. Common Room is built with data privacy at its core. We're fully GDPR compliant. Your data is encrypted in transit and at rest, and we give you the controls you need to manage data access, retention, and deletion across your team. You can learn more at commonroom.io/security .
+Find your best buyers.
+Request demo
+We use tracking to better understand our visitors. Read more. We use cookies and similar technologies to better understand our visitors and personalize your experience. Read more.
+Decline
+Preferences
+OK

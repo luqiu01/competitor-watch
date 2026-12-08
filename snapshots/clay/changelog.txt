@@ -4,13 +4,21 @@ Experience the movement
 Clay changelog
 New at Clay
 Highlighted features
+Clay Workflows
+Run your whole GTM process on one canvas, from search to enrichment to CRM update
+Learn more
 Clay Global Agent
 Tell Clay the play you want to run, and it plans and builds it for you
-Learn more
 Clay Agent Plugin (CLI & API)
 Build workflows, run enrichments, and manage audiences from any coding agent
-Clay Sequencer 2.0
-Run cold outbound from the same place your GTM data already lives
+Dec 07, 2026
+Product Roundup Week of November 30, 2026
+Feature highlight
+Beta
+Product Roundup Week of November 30, 2026
+Workflows Node Sidebar - Search every node type and add preconfigured nodes from a persistent sidebar.
+Workflows in Folders - Organize workflows alongside workbooks and tables in one shared folder structure.
+Learn more
 Nov 30, 2026
 Product Roundup Week of November 23, 2026
 Feature highlight
