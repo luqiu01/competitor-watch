@@ -1,6 +1,3 @@
-GTM engineering
-54% of the fastest-growing private B2B SaaS companies have a GTM engineer.
-Experience the movement
 Clay changelog
 New at Clay
 Highlighted features
@@ -11,6 +8,17 @@ Clay Global Agent
 Tell Clay the play you want to run, and it plans and builds it for you
 Clay Agent Plugin (CLI & API)
 Build workflows, run enrichments, and manage audiences from any coding agent
+Dec 14, 2026
+Product Roundup Week of December 7, 2026
+Feature highlight
+Beta
+Product Roundup Week of December 7, 2026
+Flex Plan - Pay monthly for occasional enrichment work with a new $50 plan.
+Equifax Integration - Search Equifax's business directory and enrich businesses with firmographics and risk scores.
+Enrichment Caching - Reuse enrichment results your workspace already paid for instead of buying them again.
+Sequencer Event Export - Download every event from a sequence to CSV for custom analysis.
+Audiences Improvements - Import from Microsoft Dynamics 365, target people by current or former company, and automate around segments.
+Learn more
 Dec 07, 2026
 Product Roundup Week of November 30, 2026
 Feature highlight
